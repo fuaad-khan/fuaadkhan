@@ -208,9 +208,9 @@
         return d
       }
 
-      // The site's route arc: a gentle bow between two stops so the line reads as travel
+      // The site's route arc: a gentle bow between two stops, always to the north, so the line reads as travel
       function routePath([x1, y1], [x2, y2]) {
-        const k = 0.18
+        const k = x2 >= x1 ? 0.18 : -0.18
         return `M${f(x1)} ${f(y1)} Q${f((x1 + x2) / 2 + (y2 - y1) * k)} ${f((y1 + y2) / 2 - (x2 - x1) * k)} ${f(x2)} ${f(y2)}`
       }
 

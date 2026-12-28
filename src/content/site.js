@@ -7,8 +7,8 @@ const year = typeof __BUILD_YEAR__ === 'undefined' ? new Date().getFullYear() : 
 export const site = {
   name: 'Fuaad Khan',
   eyebrow: 'Portfolio',
-  identity: ['GIS Supervisor', 'GIS Developer', 'Inland Empire, CA'],
-  lede: 'I build enterprise GIS infrastructure, data pipelines, and the web mapping applications that run on them. Six-plus years in public-sector GIS, from sole GIS staff to supervisor.',
+  identity: ['GIS Solutions Engineer', 'GIS Developer', 'Los Angeles, CA'],
+  lede: 'I build enterprise GIS infrastructure, data pipelines, and the web mapping applications that run on them. Six-plus years in public-sector GIS, from sole GIS staff to supervisor to solutions engineer.',
   portrait: { alt: 'Portrait of Fuaad Khan' },
 
   // Floating glass nav; the three app names come from apps.js
@@ -65,7 +65,7 @@ export const site = {
   close: {
     eyebrow: 'What’s next',
     headline: 'Let’s put something on a map.',
-    body: 'Open to GIS development roles and collaborations: enterprise GIS architecture, web mapping applications, and geospatial data pipelines.',
+    body: 'Have inquiries or want to connect?',
     links: [
       { label: 'Email', text: 'fuaadetl@gmail.com', href: 'mailto:fuaadetl@gmail.com' },
       {

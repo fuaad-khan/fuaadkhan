@@ -68,6 +68,17 @@
   }
 }
 
+/* Phones: the two titles no longer fit one line, so every part takes its own */
+@media (max-width: 419px) {
+  .identity > * {
+    flex-basis: 100%;
+  }
+
+  .identity .dot {
+    display: none;
+  }
+}
+
 .lede {
   max-width: 36rem;
   margin-top: var(--space-5);
