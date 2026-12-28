@@ -5,17 +5,18 @@ import { useDrawOnView } from './useDrawOnView'
 import { useRise } from './useRise'
 import styles from './Journey.module.css'
 
-// The Journey: a centred heading, the career map that draws its route once in view, and the three stops as cards below it; each rises in one after another
+// The Journey: a centred heading, the career map that draws its route once in view, and the stops as cards below it; each rises in one after another
 export default function Journey({ site, stops }) {
   const ref = useRef(null)
   const mapRef = useRef(null)
 
   useRise(ref, { stagger: 0.15 })
-  useDrawOnView(mapRef)
+  const glance = useDrawOnView(mapRef)
 
-  // Lights the pin of the stop whose card is under the pointer (null clears it)
+  // Lights the pin of the stop whose card is under the pointer, bringing it into view if the map has zoomed past it (null clears it)
   const pointStop = (index) => {
     for (const pin of mapRef.current?.querySelectorAll('[data-pin]') ?? []) pin.toggleAttribute('data-on', pin.dataset.pin === index)
+    glance(index)
   }
 
   return (

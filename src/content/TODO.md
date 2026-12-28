@@ -6,6 +6,7 @@ What remains after the redesign (WP0–WP9). Resolve, then delete the line.
 
 - [ ] **Yard Plan, feature 3** — "Staff upload it back for review." The app has a GeoJSON upload; confirm planning staff actually use it to review plans, or cut the sentence in `apps.js`.
 - [ ] **UCLA bullets** — degree and minor are from the résumé; the "cartography, spatial analysis" line comes from PROJECT_GUIDELINES, not the transcript.
+- [ ] **West Hollywood bullets** — standard new-role wording for now; replace it with real responsibilities and projects in `timeline.js` as the role takes shape.
 - [ ] **Lede** — "Six-plus years in public-sector GIS" counts from Oct 2020 (City Net SoCal, a nonprofit working for the City of Anaheim). Confirm the "public-sector" framing.
 - [ ] **City seal** — shown in the Map My City captures and the intro's seal sweep on the strength of permission "in hand or forthcoming". Confirm it is in hand.
 - [ ] **Nearmap imagery** — the Yard Plan and Green Check captures and the Map My City loops use Nearmap aerials with the "© Nearmap" credit visible. Confirm the licence covers a public portfolio.
