@@ -21,13 +21,13 @@ Rules:
 ## Page structure
 
 ### 0. Hero
-- Name, one-line identity: *GIS Supervisor · GIS Developer · Inland Empire, CA*
+- Name, one-line identity: *GIS Solutions Engineer · GIS Developer · Los Angeles, CA*
 - Subtle cue that the page scrolls (a thin line that begins to draw downward).
 - Sets the visual language for the timeline that follows.
 
-### 1. Career timeline (three chapters)
+### 1. Career timeline (four chapters)
 
-A single continuous timeline line runs through all three. As the user scrolls, the line draws forward and each stop lights up. A small map inset moves between locations to reinforce "journey."
+A single continuous timeline line runs through all four. As the user scrolls, the line draws forward and each stop lights up. A small map inset moves between locations to reinforce "journey."
 
 **1a. UCLA — B.A. Geography**
 - Where it started: spatial thinking, cartography, analysis.
@@ -37,9 +37,12 @@ A single continuous timeline line runs through all three. As the user scrolls, t
 - Bridge chapter: GIS meets data engineering. Applied mapping to real operational problems.
 - Show a shift from "making maps" to "building data pipelines that feed maps."
 
-**1c. City of San Jacinto — GIS Coordinator → GIS Supervisor (July 2021 – present)**
-- Built the city's enterprise GIS infrastructure from the ground up as the sole GIS staff member; now supervises staff.
+**1c. City of San Jacinto — GIS Coordinator → GIS Supervisor (July 2021 – November 2026)**
+- Built the city's enterprise GIS infrastructure from the ground up as the sole GIS staff member; later supervised staff.
 - The payoff chapter: architecture, integrations, ownership. This is what sets up the applications that follow.
+
+**1d. City of West Hollywood — GIS Solutions Engineer (November 2026 – present)**
+- The current role. The route runs back west from San Jacinto and the map zooms into the city as it arrives.
 
 Content for each stop lives in `src/content/timeline.js`: `{ id, org, role, dates, location, coords, headline, bullets[], media }`.
 
@@ -73,7 +76,7 @@ Each showcase follows the same beat so the rhythm is predictable:
 Content for each app lives in `src/content/apps.js`: `{ id, name, tagline, problem, audience, features[{title, body, media}], stack[], links{} }`.
 
 ### 4. Close
-- Brief "what I'm looking for" line (GIS development roles and collaborations), contact links (email, LinkedIn), and a resume download.
+- Brief invitation to get in touch ("Have inquiries or want to connect?"), contact links (email, LinkedIn), and a resume download.
 - The timeline line ends here with a final node.
 
 ## Visual and content rules

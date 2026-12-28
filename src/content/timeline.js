@@ -1,4 +1,4 @@
-// Career timeline stops, in reading order: coords are [lon, lat]; place and year label the numbered pin on the Journey map, mapPlacement (right | left | above | below) keeps that label clear of the route; labelPlacement does the same on the social card
+// Career timeline stops, in reading order: coords are [lon, lat]; place and year label the numbered pin on the Journey map, mapPlacement (right | left | above | below | above-left | above-right) keeps that label clear of the route; labelPlacement does the same on the social card
 export const timeline = [
   {
     id: 'ucla',
@@ -10,8 +10,8 @@ export const timeline = [
     place: 'Los Angeles',
     year: '2018',
     coords: [-118.4452, 34.0689],
-    mapPlacement: 'above',
-    labelPlacement: 'above',
+    mapPlacement: 'above-left',
+    labelPlacement: 'left',
     headline: 'Where spatial thinking started.',
     bullets: [
       'Geography major with a minor in Geographic Information Systems and Technologies.',
@@ -44,19 +44,39 @@ export const timeline = [
     kind: 'Enterprise GIS',
     org: 'City of San Jacinto',
     role: 'GIS Coordinator to GIS Supervisor',
-    dates: 'Jul 2021 – present',
+    dates: 'Jul 2021 – Nov 2026',
     location: 'San Jacinto, CA',
     place: 'San Jacinto',
     year: '2021',
     coords: [-116.9581, 33.7838],
     mapPlacement: 'below',
-    labelPlacement: 'above',
+    labelPlacement: 'below',
     headline: 'Built the city’s enterprise GIS from zero.',
     bullets: [
       'Sole GIS staff: stood up test and production ArcGIS Enterprise from the ground up.',
       'Integrated GIS with Tyler EPL permitting and OpenGov EAM asset management.',
       'Led a YOLOv8 computer-vision pipeline that geolocates potholes and traffic assets.',
       'Promoted to Supervisor in 2025: hiring, leading staff, directing GIS strategy citywide.',
+    ],
+  },
+  {
+    id: 'westhollywood',
+    kind: 'GIS Solutions',
+    org: 'City of West Hollywood',
+    role: 'GIS Solutions Engineer',
+    dates: 'Nov 2026 – present',
+    location: 'West Hollywood, CA',
+    place: 'West Hollywood',
+    year: '2026',
+    coords: [-118.37, 34.0907],
+    mapPlacement: 'above-right',
+    labelPlacement: 'above',
+    headline: 'GIS solutions for a new city.',
+    bullets: [
+      'Designing, building, and supporting GIS solutions for city departments.',
+      'Developing web mapping applications and tools for staff and the community.',
+      'Connecting GIS with the city’s business systems, data, and workflows.',
+      'Partnering with departments to turn their needs into practical spatial tools.',
     ],
   },
 ]

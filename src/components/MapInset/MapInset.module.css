@@ -21,6 +21,21 @@
   height: auto;
 }
 
+/* The Journey's draw sets --zoom / --pan-x / --pan-y on the svg; at rest without it, the whole route shows */
+.camera {
+  transform: translate(var(--pan-x, 0px), var(--pan-y, 0px)) scale(var(--zoom, 1));
+}
+
+/* Fades in with the zoom: at full extent it is smaller than the pin */
+.city {
+  fill: color-mix(in srgb, var(--accent) 12%, transparent);
+  stroke: color-mix(in srgb, var(--accent) 70%, transparent);
+  stroke-width: 1.25px;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+  opacity: calc((var(--zoom, 1) - 1) / 4);
+}
+
 @container (min-width: 300px) {
   .svg {
     --k: 1.25;
@@ -90,7 +105,13 @@
 
 /* A point drawn at screen scale: its children are in CSS px around the projected spot */
 .place {
-  transform: translate(var(--x), var(--y)) scale(var(--k));
+  transform: translate(calc(var(--x) + var(--nudge, 0px)), var(--y)) scale(calc(var(--k) / var(--zoom, 1)));
+}
+
+/* Slides the last badge east until it clears its neighbour (21px centre to centre); zero on wide maps and once zoomed in */
+.last,
+.marker {
+  --nudge: max(0px, calc(21px * var(--k) / var(--zoom, 1) - var(--gap)));
 }
 
 .ocean {
@@ -106,7 +127,7 @@
 .route {
   fill: none;
   stroke: var(--accent);
-  stroke-width: calc(var(--k) * 2.25px);
+  stroke-width: calc(var(--k) * 2.25px / var(--zoom, 1));
   stroke-linecap: butt;
 }
 
@@ -176,7 +197,8 @@
 .marker {
   --mx: var(--end-x);
   --my: var(--end-y);
-  transform: translate(var(--mx), var(--my)) scale(var(--k));
+  --settled: 1;
+  transform: translate(calc(var(--mx) + var(--nudge) * var(--settled)), var(--my)) scale(calc(var(--k) / var(--zoom, 1)));
 }
 
 .halo {
@@ -215,5 +237,6 @@
   :global(.js) .marker {
     --mx: var(--start-x);
     --my: var(--start-y);
+    --settled: 0;
   }
 }

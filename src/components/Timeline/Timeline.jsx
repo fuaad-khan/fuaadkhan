@@ -1,7 +1,7 @@
 import { site } from '../../content/site'
 import styles from './Timeline.module.css'
 
-// The three career stops as cards under the Journey map: a row on wide screens, stacked below that; each carries its map pin's number
+// The career stops as cards under the Journey map: two by two on wide screens, stacked below that; each carries its map pin's number
 export default function Timeline({ stops, label, onPointStop }) {
   // The card under the pointer names its stop (null between and outside cards), so the map can light the matching pin
   const point = (event) => onPointStop?.(event.target.closest?.('[data-stop-card]')?.dataset.stopCard ?? null)
